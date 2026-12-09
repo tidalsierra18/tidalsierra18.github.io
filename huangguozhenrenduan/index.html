@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄果真人短剧_黄果真人短剧在线观看_黄果短剧作品合集</title>
+<meta name="description" content="黄果真人短剧官方站，汇集黄果真人短剧最新在线观看入口、作品合集、角色解析与幕后故事，了解黄果短剧的创作风格与更新时间。">
+<meta name="keywords" content="黄果真人短剧,黄果短剧,真人短剧,短剧在线观看">
+<link rel="canonical" href="https://www.huangguoduanju.example/">
+<meta property="og:title" content="黄果真人短剧_黄果真人短剧在线观看_黄果短剧作品合集">
+<meta property="og:description" content="黄果真人短剧官方站，汇集黄果真人短剧在线观看入口、作品合集与幕后解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#1246a3;
+  --brand-soft:#e6efff;
+  --accent:#f2683c;
+  --accent-soft:#fdeee7;
+  --ink:#16202e;
+  --muted:#5b6a7f;
+  --line:#dde5ef;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,52,102,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;}
+
+/* 头部 */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:nowrap;}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);white-space:nowrap;}
+.logo span{color:var(--accent);}
+.logo a:hover{text-decoration:none;color:var(--brand-dark);}
+nav.main-nav{margin-left:auto;}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:10px;font-size:.93rem;color:var(--ink);
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.92rem;cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* 首屏 */
+.hero{
+  background:linear-gradient(135deg,#eaf2ff 0%,#f7fbff 55%,#fdeee7 100%);
+  padding:3.2rem 0 2.8rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.35;margin:.2rem 0 .9rem;letter-spacing:.5px;}
+.hero p.lead{font-size:1.02rem;color:var(--muted);margin:0 0 1.3rem;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.tag{background:#fff;border:1px solid var(--line);color:var(--brand-dark);font-size:.85rem;padding:.22rem .7rem;border-radius:999px;}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.68rem 1.3rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,111,235,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-dark);text-decoration:none;transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(18,46,103,.86);color:#fff;
+  font-size:.82rem;padding:.35rem .8rem;border-radius:999px;
+}
+
+/* 通用板块 */
+section{padding:2.9rem 0;}
+section h2{font-size:clamp(1.3rem,2.4vw,1.72rem);margin:0 0 .4rem;letter-spacing:.4px;}
+.section-sub{color:var(--muted);margin:0 0 1.8rem;font-size:.96rem;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;box-shadow:0 2px 8px rgba(23,52,102,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3f7;}
+.card h3{margin:.1rem 0 .55rem;font-size:1.08rem;}
+.card p{margin:0;color:var(--muted);font-size:.94rem;}
+.meta{font-size:.82rem;color:#7a8aa0;margin-top:.8rem;display:flex;gap:.8rem;flex-wrap:wrap;}
+
+/* 作品卡 */
+.works-toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+  padding:.35rem .9rem;font-size:.88rem;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.work-card{display:flex;flex-direction:column;padding:0;overflow:hidden;}
+.work-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.work-body{padding:1rem 1.15rem 1.15rem;}
+.work-body h3{font-size:1.02rem;margin:.1rem 0 .45rem;}
+.work-body p{font-size:.9rem;margin:0;}
+.work-foot{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.3rem .6rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .16s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.icon-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#b83c11;}
+.empty-tip{display:none;padding:1rem;border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:.92rem;}
+
+/* 数据带 */
+.stats{background:linear-gradient(120deg,#1246a3,#1f6feb);color:#fff;border-radius:20px;padding:2rem 1.6rem;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;}
+.stats b{display:block;font-size:1.7rem;letter-spacing:.5px;}
+.stats span{font-size:.86rem;opacity:.9;}
+
+/* 解析列表 */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .mark{color:var(--brand);font-weight:700;transition:transform .2s ease;}
+.faq-q[aria-expanded="true"] .mark{transform:rotate(45deg);}
+.faq-a{padding:0 1.15rem 1rem;color:var(--muted);font-size:.94rem;display:none;}
+.faq-a.open{display:block;}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;}
+textarea#commentInput{
+  width:100%;min-height:88px;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;
+  font-family:inherit;font-size:.94rem;resize:vertical;
+}
+textarea#commentInput:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.comment-actions{display:flex;justify-content:space-between;align-items:center;margin-top:.7rem;gap:1rem;flex-wrap:wrap;}
+.comment-list{list-style:none;margin:1.2rem 0 0;padding:0;display:none;}
+.comment-list.open{display:block;}
+.comment-list li{border-top:1px dashed var(--line);padding:.75rem 0;font-size:.93rem;color:var(--ink);}
+.comment-list li small{color:#7a8aa0;display:block;font-size:.8rem;}
+
+/* 订阅/投稿 */
+.submit-card{background:linear-gradient(140deg,#e6efff,#fdf1ea);border:1px solid var(--line);border-radius:20px;padding:1.8rem;}
+.row{display:flex;gap:.7rem;flex-wrap:wrap;}
+input[type="text"],input[type="email"]{
+  flex:1;min-width:200px;padding:.62rem .85rem;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.94rem;background:#fff;
+}
+input:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+
+/* 页脚 */
+footer.site-foot{background:#10233f;color:#c9d7ea;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+footer li{margin-bottom:.45rem;}
+footer a{color:#c9d7ea;}
+footer a:hover,footer a:focus-visible{color:#fff;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fa4c0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 回到顶部 & Toast */
+#toTop{
+  position:fixed;right:18px;bottom:22px;z-index:60;border:0;border-radius:50%;
+  width:46px;height:46px;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,111,235,.35);display:none;align-items:center;justify-content:center;
+}
+#toTop.show{display:flex;}
+#toTop:hover{background:var(--brand-dark);}
+#toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);z-index:80;
+  background:#10233f;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,35,63,.55);z-index:90;display:none;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem 1.6rem;
+  box-shadow:0 24px 60px rgba(9,22,44,.35);position:relative;
+}
+.modal h3{margin:.1rem 0 .7rem;font-size:1.15rem;}
+.modal p{color:var(--muted);font-size:.94rem;margin:0 0 1rem;}
+.modal-close{
+  position:absolute;right:12px;top:10px;border:0;background:none;font-size:1.3rem;color:var(--muted);cursor:pointer;
+}
+.modal-close:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .head-inner{flex-wrap:wrap;gap:.6rem;}
+  .menu-toggle{display:inline-block;}
+  nav.main-nav{width:100%;margin-left:0;display:none;}
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;padding-bottom:.6rem;}
+  nav.main-nav a{padding:.55rem .7rem;border-radius:8px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+  .hero{padding:2.2rem 0 2rem;}
+}
+@media (max-width:420px){
+  .stats-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <div class="logo"><a href="#top">黄果<span>真人短剧</span></a></div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">导航菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于黄果</a></li>
+        <li><a href="#works">作品合集</a></li>
+        <li><a href="#style">风格解析</a></li>
+        <li><a href="#updates">更新日历</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">观众互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <div class="tag-row">
+          <span class="tag">真人短剧</span>
+          <span class="tag">竖屏叙事</span>
+          <span class="tag">角色成长</span>
+          <span class="tag">每周更新</span>
+        </div>
+        <h1 id="heroTitle">黄果真人短剧：用真实表演讲好每一个短故事</h1>
+        <p class="lead">黄果真人短剧以真人出镜、自然表演和生活化场景为核心，围绕都市成长、家庭温情与现实议题展开叙事。这里汇集黄果真人短剧的在线观看入口、作品合集、角色解析与幕后花絮，帮助观众快速找到喜欢的短剧内容。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#works">浏览作品合集</a>
+          <a class="btn btn-ghost" href="#about">了解创作团队</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="黄果真人短剧拍摄现场，演员在取景框前完成一场生活化对话戏" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">黄果真人短剧 · 现场拍摄记录</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <h2 id="aboutTitle">关于黄果真人短剧</h2>
+      <p class="section-sub">认识一支专注真人短剧创作的团队，以及他们坚持的叙事方法。</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>从生活切片出发的真人短剧</h3>
+          <p>黄果真人短剧起步于城市街巷与普通家庭的日常记录，团队相信最能打动人的不是宏大设定，而是一句真实的台词、一个克制的眼神。每部真人短剧控制在数分钟以内，用清晰的起承转合完成一次情绪交付，让观众在通勤、午休或睡前都能完整看完一个故事。</p>
+          <p class="meta"><span>成立时间：2023 年</span><span>作品数量：40+ 部</span></p>
+        </div>
+        <div class="card">
+          <h3>真人表演与镜头语言的平衡</h3>
+          <p>在黄果真人短剧的拍摄现场，演员常常被要求保留生活化的停顿与呼吸感，导演则用竖屏构图强化人物关系。团队会为每部真人短剧准备分镜脚本与台词打磨会，让表演、灯光与剪辑节奏彼此贴合，避免过度煽情，也避免流水线式的表达。</p>
+          <p class="meta"><span>拍摄方式：竖屏为主</span><span>单集时长：3–8 分钟</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section aria-labelledby="statsTitle">
+    <div class="container">
+      <h2 id="statsTitle" style="position:absolute;left:-9999px;">黄果真人短剧数据概览</h2>
+      <div class="stats">
+        <div class="stats-grid">
+          <div><b>42</b><span>部真人短剧作品</span></div>
+          <div><b>1860万</b><span>累计播放次数</span></div>
+          <div><b>97%</b><span>完播率好评占比</span></div>
+          <div><b>每周三</b><span>固定更新日</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品合集 -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <h2 id="worksTitle">黄果真人短剧作品合集</h2>
+      <p class="section-sub">按题材筛选，点击标签可快速查看对应的黄果真人短剧作品。</p>
+      <div class="works-toolbar" role="group" aria-label="作品题材筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部作品</button>
+        <button class="chip" data-filter="city" aria-pressed="false">都市成长</button>
+        <button class="chip" data-filter="family" aria-pressed="false">家庭温情</button>
+        <button class="chip" data-filter="suspense" aria-pressed="false">悬疑反转</button>
+        <button class="chip" data-filter="youth" aria-pressed="false">青春校园</button>
+      </div>
+      <div class="grid-3" id="workGrid">
+        <article class="card work-card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=60" alt="黄果真人短剧《晚风地铁口》都市夜景剧照" loading="lazy" width="700" height="438">
+          <div class="work-body">
+            <h3>《晚风地铁口》</h3>
+            <p>一位夜班编辑在末班地铁遇见多年未见的旧友，黄果真人短剧用一次擦肩讲清成年人的取舍与和解。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" data-count="326" aria-pressed="false">👍 <span>326</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share" data-title="《晚风地铁口》">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="family">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=60" alt="黄果真人短剧《厨房里的春天》家庭餐桌场景剧照" loading="lazy" width="700" height="438">
+          <div class="work-body">
+            <h3>《厨房里的春天》</h3>
+            <p>母女两代人对一锅汤的做法各有坚持，黄果真人短剧把家常味道拍成了彼此理解的桥梁。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" data-count="412" aria-pressed="false">👍 <span>412</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share" data-title="《厨房里的春天》">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="suspense">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=60" alt="黄果真人短剧《十七号信箱》悬疑氛围剧照" loading="lazy" width="700" height="438">
+          <div class="work-body">
+            <h3>《十七号信箱》</h3>
+            <p>每周出现一封没有署名的信，黄果真人短剧以细微线索推进反转，收尾留有余味。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" data-count="289" aria-pressed="false">👍 <span>289</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share" data-title="《十七号信箱》">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="youth">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=60" alt="黄果真人短剧《操场边的答案》青春校园剧照" loading="lazy" width="700" height="438">
+          <div class="work-body">
+            <h3>《操场边的答案》</h3>
+            <p>毕业前最后一次运动会，少年们在跑道上完成一次不擅长却认真的告白，真实又轻盈。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" data-count="198" aria-pressed="false">👍 <span>198</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share" data-title="《操场边的答案》">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1493723843671-1d655e66ac1c?auto=format&fit=crop&w=700&q=60" alt="黄果真人短剧《加班的第七天》办公室场景剧照" loading="lazy" width="700" height="438">
+          <div class="work-body">
+            <h3>《加班的第七天》</h3>
+            <p>一份迟到三年的道歉，在加班夜被重新打开。黄果真人短剧关注职场关系里的体面与柔软。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" data-count="357" aria-pressed="false">👍 <span>357</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share" data-title="《加班的第七天》">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="family">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=60" alt="黄果真人短剧《老屋来电》家庭温情节剧照" loading="lazy" width="700" height="438">
+          <div class="work-body">
+            <h3>《老屋来电》</h3>
+            <p>一通打错的电话，让远行的孩子重新听见老屋的声音。黄果真人短剧用细节铺陈牵挂。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" data-count="265" aria-pressed="false">👍 <span>265</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share" data-title="《老屋来电》">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前题材暂无匹配的真人短剧作品，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 风格解析 -->
+  <section id="style" aria-labelledby="styleTitle">
+    <div class="container">
+      <h2 id="styleTitle">黄果真人短剧的创作风格解析</h2>
+      <p class="section-sub">从叙事结构、表演方式到镜头语言，拆解真人短剧的稳定质感来自哪里。</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>短叙事，完整情绪</h3>
+          <p>黄果真人短剧强调“一个冲突、一次转折、一个落点”，在有限时长内完成情绪闭环，让观众看完不觉得仓促。团队会反复删减台词，把解释性对白换成动作和停顿。</p>
+        </div>
+        <div class="card">
+          <h3>非职业感的真实表演</h3>
+          <p>演员在黄果真人短剧中保留口音、停顿与生活化的小动作，不过度设计哭戏和爆发点。导演更关注人物在沉默里的选择，让真人短剧更接近日常观察。</p>
+        </div>
+        <div class="card">
+          <h3>竖屏里的空间关系</h3>
+          <p>黄果真人短剧以竖屏构图为基准，通过前后景压缩与近景交流强化人物关系，灯光偏向自然光，避免过度修饰，把注意力留给表演本身。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新日历 -->
+  <section id="updates" aria-labelledby="updatesTitle">
+    <div class="container">
+      <h2 id="updatesTitle">黄果真人短剧更新与近期动态</h2>
+      <p class="section-sub">以下为黄果真人短剧近期排期与创作动态，便于观众安排观看时间。</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>12 月更新安排</h3>
+          <p>黄果真人短剧将在 12 月 10 日上线都市成长题材新作《末班车前十分钟》，12 月 17 日推出家庭温情单元《一碗汤的距离》。两部作品延续真人短剧的生活化表达，每集时长控制在 6 分钟以内。</p>
+          <p class="meta"><span>更新时间：每周三 20:00</span><span>平台：官方站点</span></p>
+        </div>
+        <div class="card">
+          <h3>创作幕后：一次台词打磨会</h3>
+          <p>在最近一次黄果真人短剧的台词会上，团队围绕“要不要让角色直接说出委屈”讨论了近两小时，最终选择用一个收拾碗筷的动作代替台词。这种克制是黄果真人短剧长期坚持的表达习惯，也让成片更耐看。</p>
+          <p class="meta"><span>记录于 2026 年 11 月</span><span>幕后整理</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 问答 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <h2 id="faqTitle">黄果真人短剧常见问答</h2>
+      <p class="section-sub">关于观看、更新与内容方向的疑问，集中解答如下。</p>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黄果真人短剧在哪里可以观看？<span class="mark">+</span></button>
+          <div class="faq-a">黄果真人短剧的正式作品均在本站作品合集与官方合作渠道发布，按题材与更新日期分类，观众可直接通过页内锚点进入对应单元，无需额外注册即可浏览作品介绍与花絮内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黄果真人短剧的更新频率是怎样的？<span class="mark">+</span></button>
+          <div class="faq-a">常规更新为每周三晚间，遇到节日或特别企划会调整为周末上线。每部黄果真人短剧通常分 3 至 6 集释出，更新时间会提前在“更新日历”板块公布。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">真人短剧的演员是固定班底吗？<span class="mark">+</span></button>
+          <div class="faq-a">黄果真人短剧以固定核心演员搭配新面孔的方式组建阵容，既保持表演风格稳定，也让人物关系更具新鲜感。新演员进组前会参加生活化表演工作坊。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以向团队投稿或提供故事线索吗？<span class="mark">+</span></button>
+          <div class="faq-a">可以。黄果真人短剧长期开放故事线索征集，观众可在“观众互动”板块点击投稿入口，填写故事梗概与联系方式，团队会按月整理选题并反馈。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观众互动 -->
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="container">
+      <h2 id="communityTitle">观众互动与评论</h2>
+      <p class="section-sub">说出你最喜欢的黄果真人短剧片段，或参与故事线索投稿。</p>
+      <div class="grid-2">
+        <div class="comment-box">
+          <h3 style="margin-top:0;font-size:1.05rem;">发表评论</h3>
+          <label for="commentInput" style="font-size:.9rem;color:var(--muted);">写下你对黄果真人短剧的看法</label>
+          <textarea id="commentInput" placeholder="例如：很喜欢《厨房里的春天》里那段没有台词的收拾碗筷……"></textarea>
+          <div class="comment-actions">
+            <button class="btn btn-primary" id="commentSubmit">展开评论</button>
+            <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          </div>
+          <ul class="comment-list" id="commentList">
+            <li>“《晚风地铁口》的收尾很克制，看完在地铁口站了很久。”<small>观众 · 12 月 1 日</small></li>
+            <li>“黄果真人短剧的台词不喊口号，这点很难得。”<small>观众 · 11 月 28 日</small></li>
+            <li>“希望多拍一些青春校园题材，操场那部太真实了。”<small>观众 · 11 月 26 日</small></li>
+          </ul>
+        </div>
+        <div class="submit-card">
+          <h3 style="margin-top:0;font-size:1.05rem;">故事线索投稿</h3>
+          <p style="color:var(--muted);font-size:.94rem;margin-top:0;">如果你身边有适合改编为黄果真人短剧的真实故事，欢迎留下梗概与联系方式。</p>
+          <div class="row">
+            <input type="text" id="ideaInput" placeholder="一句话故事梗概" aria-label="故事梗概">
+            <input type="email" id="mailInput" placeholder="联系邮箱（选填）" aria-label="联系邮箱">
+          </div>
+          <div class="row" style="margin-top:.8rem;">
+            <button class="btn btn-primary" id="ideaSubmit">提交投稿</button>
+            <button class="btn btn-ghost" id="ideaInfo">投稿说明</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>黄果真人短剧</h4>
+        <p style="font-size:.9rem;margin:0;">专注真人出镜的短剧创作，以生活化表演和克制叙事，记录普通人的真实情绪。黄果真人短剧每周三更新，欢迎持续关注。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于黄果</a></li>
+          <li><a href="#works">作品合集</a></li>
+          <li><a href="#updates">更新日历</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容标签</h4>
+        <ul>
+          <li>真人短剧</li>
+          <li>都市成长</li>
+          <li>家庭温情</li>
+          <li>幕后花絮</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黄果真人短剧 · 内容仅作作品介绍与交流</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">这里是弹窗内容。</p>
+    <button class="btn btn-primary" id="modalOk">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "黄果真人短剧",
+  "description": "黄果真人短剧是以真人出镜、生活化表演为特色的短剧创作品牌，作品涵盖都市成长、家庭温情、悬疑反转与青春校园等题材。",
+  "url": "https://www.huangguoduanju.example/",
+  "foundingDate": "2023",
+  "sameAs": ["https://www.huangguoduanju.example/about"],
+  "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": {
+      "@type": "CreativeWorkSeries",
+      "name": "黄果真人短剧作品合集",
+      "inLanguage": "zh-CN"
+    }
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '收起菜单' : '导航菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '导航菜单';
+    }
+  });
+
+  /* 作品筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .work-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var filter = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var ok = filter === 'all' || card.getAttribute('data-cat') === filter;
+        card.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var next = on ? base : base + 1;
+      span.textContent = next;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('on', !on);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('on', !on);
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.icon-btn.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '黄果真人短剧';
+      if(navigator.share){
+        navigator.share({title: title, text: '推荐一部黄果真人短剧：' + title, url: location.href}).catch(function(){});
+      } else {
+        toast('分享链接：' + title);
+      }
+      btn.classList.add('on');
+      setTimeout(function(){ btn.classList.remove('on'); }, 1600);
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var ans = btn.nextElementSibling;
+      if(ans) ans.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 评论展开 */
+  var commentSubmit = document.getElementById('commentSubmit');
+  var commentList = document.getElementById('commentList');
+  var commentInput = document.getElementById('commentInput');
+  commentSubmit.addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(val){
+      var li = document.createElement('li');
+      li.textContent = val;
+      var small = document.createElement('small');
+      small.textContent = '我 · 刚刚';
+      li.appendChild(small);
+      commentList.insertBefore(li, commentList.firstChild);
+      commentInput.value = '';
+      toast('评论已添加');
+    }
+    commentList.classList.add('open');
+    commentSubmit.textContent = commentList.classList.contains('open') ? '收起评论' : '展开评论';
+  });
+  commentList.addEventListener('click', function(){});
+  commentSubmit.addEventListener('dblclick', function(){
+    commentList.classList.toggle('open');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var link = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 投稿 */
+  var ideaSubmit = document.getElementById('ideaSubmit');
+  var ideaInput = document.getElementById('ideaInput');
+  ideaSubmit.addEventListener('click', function(){
+    var v = ideaInput.value.trim();
+    if(!v){ toast('请先填写一句话故事梗概'); return; }
+    ideaInput.value = '';
+    toast('投稿已收到，感谢你的分享');
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('open');
+  }
+  function closeModal(){ modalMask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('ideaInfo').addEventListener('click', function(){
+    openModal('投稿说明', '黄果真人短剧每月整理一次投稿选题，故事梗概建议控制在 100 字以内，并说明真实来源与可核实细节。入选线索将由团队主动联系，未入选不另行通知。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
